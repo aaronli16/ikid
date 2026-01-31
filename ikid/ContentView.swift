@@ -9,14 +9,23 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            TabView {
+                Text("Good Jokes")
+                    .tabItem {
+                        Label("Good", systemImage: "face.smiling") // symbols coming from sf-symbols
+                    }
+                
+                Text("Pun Jokes")
+                    .tabItem {
+                        Label("Pun", systemImage: "textformat")
+                    }
+                
+                Text("Dad Jokes")
+                    .tabItem {
+                        Label("Dad", systemImage: "figure.and.child.holdinghands")
+                    }
+            }
         }
-        .padding()
-    }
 }
 
 #Preview {
