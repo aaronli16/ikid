@@ -10,20 +10,22 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
             TabView {
-                Text("Good Jokes")
+                JokeCategoryView(jokes: goodJokes)
                     .tabItem {
                         Label("Good", systemImage: "face.smiling") // symbols coming from sf-symbols
                     }
                 
-                Text("Pun Jokes")
+                JokeCategoryView(jokes: punJokes)
                     .tabItem {
                         Label("Pun", systemImage: "textformat")
                     }
                 
-                Text("Dad Jokes")
+                JokeCategoryView(jokes: dadJokes)
                     .tabItem {
                         Label("Dad", systemImage: "figure.and.child.holdinghands")
                     }
+                KnockKnockView()
+                    .tabItem { Label("Knock", systemImage: "hand.raised.fill") }
             }
         }
 }

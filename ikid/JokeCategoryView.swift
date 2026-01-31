@@ -16,16 +16,27 @@ struct JokeCategoryView: View {
     
     var body: some View {
         VStack {
+           
+            Text("\(currentIndex + 1) / \(jokes.count)")
+                .font(.title2)
+                .foregroundColor(.gray)
             Spacer()
             
             Text(showPunchline ? jokes[currentIndex].punchline : jokes[currentIndex].setup)
-            
+            .font(.title)                    
+            .multilineTextAlignment(.center)
+            .padding()
             Spacer()
             
             HStack {
-                Button("Flip") {
+                // I thought having 2 buttons is better because it allows the user to flip back and forth from the setup and punchline. Ik the directions say just to have next button, but as a user I would want to flip back and forth to reread the joke. 
+                Button("Flip")
+                {
                     showPunchline = !showPunchline
                 }
+                .buttonStyle(.bordered)
+                .controlSize(.large)
+                
                 
                 Spacer()
                 
@@ -36,6 +47,8 @@ struct JokeCategoryView: View {
                     }
                     else {currentIndex += 1}
                 }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
             }
         }
         .padding()

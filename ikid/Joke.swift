@@ -18,7 +18,7 @@ let goodJokes: [Joke] = [
          punchline: "He said 'Thanks for the phone charger, son.'"
         ),
     Joke(setup: "VC: How bigs your engineering team",
-         punchline: "Just 1. Opus.")
+         punchline: "Me: Just 1. Opus.")
     
 ]
 
